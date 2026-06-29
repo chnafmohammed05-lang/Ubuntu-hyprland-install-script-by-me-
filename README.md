@@ -71,6 +71,7 @@ preview:
 
 <img width="1920" height="1075" alt="2026-06-03-121652_hyprshot" src="https://github.com/user-attachments/assets/96b26681-d14b-4d1a-b05e-60bdb9f82e7f" />
 
+<img width="1609" height="845" alt="image" src="https://github.com/user-attachments/assets/ad15f9e6-8ef0-4eaa-9f63-5e7ecc46633f" />
 
 
 
