@@ -12,7 +12,7 @@ This repository contains an install script to set up Hyprland and related packag
 - Debian package manager (apt)
 - An account with sudo privileges
 - Internet connection
-
+- cpu power (because there is compiling)
 ## Quick start
 1. Clone this repository:
    git clone https://github.com/chnafmohammed05-lang/Ubuntu-hyprland-install-script-by-me-.git
