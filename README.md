@@ -59,3 +59,23 @@ If you want to open-source this script, consider adding an MIT license. If you w
 Maintainer: chnafmohammed05-lang
 Description: this is a install script that you can try Before i finish My Hyprbuntu os dev
 Languages: Shell (95.9%), Scheme (4.1%)
+
+preview:
+<img width="957" height="572" alt="2026-06-03-164022_hyprshot" src="https://github.com/user-attachments/assets/3d35bd5c-d337-4429-b42f-b32b42a14d20" />
+
+<img width="1920" height="1080" alt="2026-06-29-004239_hyprshot" src="https://github.com/user-attachments/assets/ad723d10-0323-4876-aef3-7ed86c8f4e06" />
+
+<img width="1920" height="1069" alt="2026-06-28-140425_hyprshot" src="https://github.com/user-attachments/assets/6aad8f81-5e8c-44a1-b02f-3a109c585bcd" />
+
+<img width="1920" height="1080" alt="2026-06-03-121855_hyprshot" src="https://github.com/user-attachments/assets/f9cba556-62ee-42ea-b628-459a85e84bb5" />
+
+<img width="1920" height="1075" alt="2026-06-03-121652_hyprshot" src="https://github.com/user-attachments/assets/96b26681-d14b-4d1a-b05e-60bdb9f82e7f" />
+
+
+
+
+
+
+
+
+
