@@ -1,0 +1,219 @@
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Lecture des listes de paquets…
+Construction de l'arbre des dépendances…
+Lecture des informations d'état…
+Les NOUVEAUX paquets suivants seront installés :
+  fonts-firacode
+0 mis à jour, 1 nouvellement installés, 0 à enlever et 12 non mis à jour.
+Il est nécessaire de prendre 1 514 ko dans les archives.
+Après cette opération, 3 005 ko d'espace disque supplémentaires seront utilisés.
+Réception de :1 http://archive.ubuntu.com/ubuntu noble/universe amd64 fonts-firacode all 6.2-2 [1 514 kB]
+1 514 ko réceptionnés en 1s (1 494 ko/s)
+Sélection du paquet fonts-firacode précédemment désélectionné.
+(Lecture de la base de données... (Lecture de la base de données... 5%(Lecture de la base de données... 10%(Lecture de la base de données... 15%(Lecture de la base de données... 20%(Lecture de la base de données... 25%(Lecture de la base de données... 30%(Lecture de la base de données... 35%(Lecture de la base de données... 40%(Lecture de la base de données... 45%(Lecture de la base de données... 50%(Lecture de la base de données... 55%(Lecture de la base de données... 60%(Lecture de la base de données... 65%(Lecture de la base de données... 70%(Lecture de la base de données... 75%(Lecture de la base de données... 80%(Lecture de la base de données... 85%(Lecture de la base de données... 90%(Lecture de la base de données... 95%(Lecture de la base de données... 100%(Lecture de la base de données... 349990 fichiers et répertoires déjà installés.)
+Préparation du dépaquetage de .../fonts-firacode_6.2-2_all.deb ...
+Dépaquetage de fonts-firacode (6.2-2) ...
+Paramétrage de fonts-firacode (6.2-2) ...
+Traitement des actions différées (« triggers ») pour fontconfig (2.15.0-1.1ubuntu2) ...
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Lecture des listes de paquets…
+Construction de l'arbre des dépendances…
+Lecture des informations d'état…
+Les NOUVEAUX paquets suivants seront installés :
+  fonts-font-awesome
+0 mis à jour, 1 nouvellement installés, 0 à enlever et 12 non mis à jour.
+Il est nécessaire de prendre 516 ko dans les archives.
+Après cette opération, 1 402 ko d'espace disque supplémentaires seront utilisés.
+Réception de :1 http://archive.ubuntu.com/ubuntu noble/main amd64 fonts-font-awesome all 5.0.10+really4.7.0~dfsg-4.1 [516 kB]
+516 ko réceptionnés en 0s (1 188 ko/s)
+Sélection du paquet fonts-font-awesome précédemment désélectionné.
+(Lecture de la base de données... (Lecture de la base de données... 5%(Lecture de la base de données... 10%(Lecture de la base de données... 15%(Lecture de la base de données... 20%(Lecture de la base de données... 25%(Lecture de la base de données... 30%(Lecture de la base de données... 35%(Lecture de la base de données... 40%(Lecture de la base de données... 45%(Lecture de la base de données... 50%(Lecture de la base de données... 55%(Lecture de la base de données... 60%(Lecture de la base de données... 65%(Lecture de la base de données... 70%(Lecture de la base de données... 75%(Lecture de la base de données... 80%(Lecture de la base de données... 85%(Lecture de la base de données... 90%(Lecture de la base de données... 95%(Lecture de la base de données... 100%(Lecture de la base de données... 350016 fichiers et répertoires déjà installés.)
+Préparation du dépaquetage de .../fonts-font-awesome_5.0.10+really4.7.0~dfsg-4.1_all.deb ...
+Dépaquetage de fonts-font-awesome (5.0.10+really4.7.0~dfsg-4.1) ...
+Paramétrage de fonts-font-awesome (5.0.10+really4.7.0~dfsg-4.1) ...
+Traitement des actions différées (« triggers ») pour fontconfig (2.15.0-1.1ubuntu2) ...
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+ 88 6071k   88 5373k    0     0  4276k      0  0:00:01  0:00:01 --:--:-- 4276k100 6071k  100 6071k    0     0  4688k      0  0:00:01  0:00:01 --:--:-- 17.9M
+FantasqueSansMono installed successfully
+Victor Font installed successfully
+Font directories:
+	/home/mohammed-chnaf/.local/share/fonts
+	/usr/share/ubuntu/fonts
+	/usr/share/gnome/fonts
+	/home/mohammed-chnaf/.local/share/flatpak/exports/share/fonts
+	/var/lib/flatpak/exports/share/fonts
+	/usr/local/share/fonts
+	/usr/share/fonts
+	/var/lib/snapd/desktop/fonts
+	/home/mohammed-chnaf/.fonts
+	/home/mohammed-chnaf/.local/share/fonts/FantasqueSansMono
+	/home/mohammed-chnaf/.local/share/fonts/FantasqueSansMonoNerd
+	/home/mohammed-chnaf/.local/share/fonts/JetBrainsMonoNerd
+	/home/mohammed-chnaf/.local/share/fonts/VictorMono
+	/usr/share/fonts/X11
+	/usr/share/fonts/cMap
+	/usr/share/fonts/cmap
+	/usr/share/fonts/opentype
+	/usr/share/fonts/pc
+	/usr/share/fonts/truetype
+	/usr/share/fonts/type1
+	/home/mohammed-chnaf/.local/share/fonts/VictorMono/EOT
+	/home/mohammed-chnaf/.local/share/fonts/VictorMono/OTF
+	/home/mohammed-chnaf/.local/share/fonts/VictorMono/TTF
+	/home/mohammed-chnaf/.local/share/fonts/VictorMono/WOFF
+	/home/mohammed-chnaf/.local/share/fonts/VictorMono/WOFF2
+	/usr/share/fonts/X11/Type1
+	/usr/share/fonts/X11/encodings
+	/usr/share/fonts/X11/misc
+	/usr/share/fonts/X11/util
+	/usr/share/fonts/cmap/adobe-cns1
+	/usr/share/fonts/cmap/adobe-gb1
+	/usr/share/fonts/cmap/adobe-japan1
+	/usr/share/fonts/cmap/adobe-japan2
+	/usr/share/fonts/cmap/adobe-korea1
+	/usr/share/fonts/opentype/font-awesome
+	/usr/share/fonts/opentype/mathjax
+	/usr/share/fonts/opentype/noto
+	/usr/share/fonts/opentype/urw-base35
+	/usr/share/fonts/truetype/3270
+	/usr/share/fonts/truetype/agave
+	/usr/share/fonts/truetype/amiga
+	/usr/share/fonts/truetype/croscore
+	/usr/share/fonts/truetype/dejavu
+	/usr/share/fonts/truetype/droid
+	/usr/share/fonts/truetype/firacode
+	/usr/share/fonts/truetype/font-awesome
+	/usr/share/fonts/truetype/fonts-atarismall
+	/usr/share/fonts/truetype/freefont
+	/usr/share/fonts/truetype/inconsolata
+	/usr/share/fonts/truetype/liberation
+	/usr/share/fonts/truetype/libreoffice
+	/usr/share/fonts/truetype/lyx
+	/usr/share/fonts/truetype/noto
+	/usr/share/fonts/truetype/quicksand
+	/usr/share/fonts/truetype/sixtyfour
+	/usr/share/fonts/truetype/ubuntu
+	/usr/share/fonts/type1/urw-base35
+	/usr/share/fonts/X11/encodings/large
+/home/mohammed-chnaf/.local/share/fonts: skipping, existing cache is valid: 1 fonts, 4 dirs
+/home/mohammed-chnaf/.local/share/fonts/FantasqueSansMono: skipping, existing cache is valid: 12 fonts, 0 dirs
+/home/mohammed-chnaf/.local/share/fonts/FantasqueSansMonoNerd: skipping, existing cache is valid: 0 fonts, 0 dirs
+/home/mohammed-chnaf/.local/share/fonts/JetBrainsMonoNerd: skipping, existing cache is valid: 96 fonts, 0 dirs
+/home/mohammed-chnaf/.local/share/fonts/VictorMono: skipping, existing cache is valid: 0 fonts, 5 dirs
+/home/mohammed-chnaf/.local/share/fonts/VictorMono/EOT: skipping, existing cache is valid: 0 fonts, 0 dirs
+/home/mohammed-chnaf/.local/share/fonts/VictorMono/OTF: skipping, existing cache is valid: 21 fonts, 0 dirs
+/home/mohammed-chnaf/.local/share/fonts/VictorMono/TTF: skipping, existing cache is valid: 21 fonts, 0 dirs
+/home/mohammed-chnaf/.local/share/fonts/VictorMono/WOFF: skipping, existing cache is valid: 21 fonts, 0 dirs
+/home/mohammed-chnaf/.local/share/fonts/VictorMono/WOFF2: skipping, existing cache is valid: 21 fonts, 0 dirs
+/usr/share/ubuntu/fonts: skipping, no such directory
+/usr/share/gnome/fonts: skipping, no such directory
+/home/mohammed-chnaf/.local/share/flatpak/exports/share/fonts: skipping, no such directory
+/var/lib/flatpak/exports/share/fonts: skipping, no such directory
+/usr/local/share/fonts: skipping, existing cache is valid: 0 fonts, 0 dirs
+/usr/share/fonts: skipping, existing cache is valid: 0 fonts, 7 dirs
+/usr/share/fonts/X11: skipping, existing cache is valid: 0 fonts, 4 dirs
+/usr/share/fonts/X11/Type1: skipping, existing cache is valid: 43 fonts, 0 dirs
+/usr/share/fonts/X11/encodings: skipping, existing cache is valid: 0 fonts, 1 dirs
+/usr/share/fonts/X11/encodings/large: skipping, existing cache is valid: 0 fonts, 0 dirs
+/usr/share/fonts/X11/misc: skipping, existing cache is valid: 89 fonts, 0 dirs
+/usr/share/fonts/X11/util: skipping, existing cache is valid: 0 fonts, 0 dirs
+/usr/share/fonts/cMap: skipping, existing cache is valid: 0 fonts, 0 dirs
+/usr/share/fonts/cmap: skipping, existing cache is valid: 0 fonts, 5 dirs
+/usr/share/fonts/cmap/adobe-cns1: skipping, existing cache is valid: 0 fonts, 0 dirs
+/usr/share/fonts/cmap/adobe-gb1: skipping, existing cache is valid: 0 fonts, 0 dirs
+/usr/share/fonts/cmap/adobe-japan1: skipping, existing cache is valid: 0 fonts, 0 dirs
+/usr/share/fonts/cmap/adobe-japan2: skipping, existing cache is valid: 0 fonts, 0 dirs
+/usr/share/fonts/cmap/adobe-korea1: skipping, existing cache is valid: 0 fonts, 0 dirs
+/usr/share/fonts/opentype: skipping, existing cache is valid: 0 fonts, 4 dirs
+/usr/share/fonts/opentype/font-awesome: skipping, existing cache is valid: 1 fonts, 0 dirs
+/usr/share/fonts/opentype/mathjax: skipping, existing cache is valid: 24 fonts, 0 dirs
+/usr/share/fonts/opentype/noto: skipping, existing cache is valid: 30 fonts, 0 dirs
+/usr/share/fonts/opentype/urw-base35: skipping, existing cache is valid: 35 fonts, 0 dirs
+/usr/share/fonts/pc: skipping, existing cache is valid: 81 fonts, 0 dirs
+/usr/share/fonts/truetype: skipping, existing cache is valid: 0 fonts, 18 dirs
+/usr/share/fonts/truetype/3270: skipping, existing cache is valid: 3 fonts, 0 dirs
+/usr/share/fonts/truetype/agave: skipping, existing cache is valid: 2 fonts, 0 dirs
+/usr/share/fonts/truetype/amiga: skipping, existing cache is valid: 1 fonts, 0 dirs
+/usr/share/fonts/truetype/croscore: skipping, existing cache is valid: 12 fonts, 0 dirs
+/usr/share/fonts/truetype/dejavu: skipping, existing cache is valid: 22 fonts, 0 dirs
+/usr/share/fonts/truetype/droid: skipping, existing cache is valid: 1 fonts, 0 dirs
+/usr/share/fonts/truetype/firacode: skipping, existing cache is valid: 6 fonts, 0 dirs
+/usr/share/fonts/truetype/font-awesome: skipping, existing cache is valid: 1 fonts, 0 dirs
+/usr/share/fonts/truetype/fonts-atarismall: skipping, existing cache is valid: 1 fonts, 0 dirs
+/usr/share/fonts/truetype/freefont: skipping, existing cache is valid: 12 fonts, 0 dirs
+/usr/share/fonts/truetype/inconsolata: skipping, existing cache is valid: 1 fonts, 0 dirs
+/usr/share/fonts/truetype/liberation: skipping, existing cache is valid: 16 fonts, 0 dirs
+/usr/share/fonts/truetype/libreoffice: skipping, existing cache is valid: 1 fonts, 0 dirs
+/usr/share/fonts/truetype/lyx: skipping, existing cache is valid: 12 fonts, 0 dirs
+/usr/share/fonts/truetype/noto: skipping, existing cache is valid: 272 fonts, 0 dirs
+/usr/share/fonts/truetype/quicksand: skipping, existing cache is valid: 4 fonts, 0 dirs
+/usr/share/fonts/truetype/sixtyfour: skipping, existing cache is valid: 1 fonts, 0 dirs
+/usr/share/fonts/truetype/ubuntu: skipping, existing cache is valid: 232 fonts, 0 dirs
+/usr/share/fonts/type1: skipping, existing cache is valid: 0 fonts, 1 dirs
+/usr/share/fonts/type1/urw-base35: skipping, existing cache is valid: 35 fonts, 0 dirs
+/var/lib/snapd/desktop/fonts: skipping, no such directory
+/home/mohammed-chnaf/.fonts: skipping, existing cache is valid: 3 fonts, 0 dirs
+/home/mohammed-chnaf/.local/share/fonts/FantasqueSansMono: skipping, looped directory detected
+/home/mohammed-chnaf/.local/share/fonts/FantasqueSansMonoNerd: skipping, looped directory detected
+/home/mohammed-chnaf/.local/share/fonts/JetBrainsMonoNerd: skipping, looped directory detected
+/home/mohammed-chnaf/.local/share/fonts/VictorMono: skipping, looped directory detected
+/usr/share/fonts/X11: skipping, looped directory detected
+/usr/share/fonts/cMap: skipping, looped directory detected
+/usr/share/fonts/cmap: skipping, looped directory detected
+/usr/share/fonts/opentype: skipping, looped directory detected
+/usr/share/fonts/pc: skipping, looped directory detected
+/usr/share/fonts/truetype: skipping, looped directory detected
+/usr/share/fonts/type1: skipping, looped directory detected
+/home/mohammed-chnaf/.local/share/fonts/VictorMono/EOT: skipping, looped directory detected
+/home/mohammed-chnaf/.local/share/fonts/VictorMono/OTF: skipping, looped directory detected
+/home/mohammed-chnaf/.local/share/fonts/VictorMono/TTF: skipping, looped directory detected
+/home/mohammed-chnaf/.local/share/fonts/VictorMono/WOFF: skipping, looped directory detected
+/home/mohammed-chnaf/.local/share/fonts/VictorMono/WOFF2: skipping, looped directory detected
+/usr/share/fonts/X11/Type1: skipping, looped directory detected
+/usr/share/fonts/X11/encodings: skipping, looped directory detected
+/usr/share/fonts/X11/misc: skipping, looped directory detected
+/usr/share/fonts/X11/util: skipping, looped directory detected
+/usr/share/fonts/cmap/adobe-cns1: skipping, looped directory detected
+/usr/share/fonts/cmap/adobe-gb1: skipping, looped directory detected
+/usr/share/fonts/cmap/adobe-japan1: skipping, looped directory detected
+/usr/share/fonts/cmap/adobe-japan2: skipping, looped directory detected
+/usr/share/fonts/cmap/adobe-korea1: skipping, looped directory detected
+/usr/share/fonts/opentype/font-awesome: skipping, looped directory detected
+/usr/share/fonts/opentype/mathjax: skipping, looped directory detected
+/usr/share/fonts/opentype/noto: skipping, looped directory detected
+/usr/share/fonts/opentype/urw-base35: skipping, looped directory detected
+/usr/share/fonts/truetype/3270: skipping, looped directory detected
+/usr/share/fonts/truetype/agave: skipping, looped directory detected
+/usr/share/fonts/truetype/amiga: skipping, looped directory detected
+/usr/share/fonts/truetype/croscore: skipping, looped directory detected
+/usr/share/fonts/truetype/dejavu: skipping, looped directory detected
+/usr/share/fonts/truetype/droid: skipping, looped directory detected
+/usr/share/fonts/truetype/firacode: skipping, looped directory detected
+/usr/share/fonts/truetype/font-awesome: skipping, looped directory detected
+/usr/share/fonts/truetype/fonts-atarismall: skipping, looped directory detected
+/usr/share/fonts/truetype/freefont: skipping, looped directory detected
+/usr/share/fonts/truetype/inconsolata: skipping, looped directory detected
+/usr/share/fonts/truetype/liberation: skipping, looped directory detected
+/usr/share/fonts/truetype/libreoffice: skipping, looped directory detected
+/usr/share/fonts/truetype/lyx: skipping, looped directory detected
+/usr/share/fonts/truetype/noto: skipping, looped directory detected
+/usr/share/fonts/truetype/quicksand: skipping, looped directory detected
+/usr/share/fonts/truetype/sixtyfour: skipping, looped directory detected
+/usr/share/fonts/truetype/ubuntu: skipping, looped directory detected
+/usr/share/fonts/type1/urw-base35: skipping, looped directory detected
+/usr/share/fonts/X11/encodings/large: skipping, looped directory detected
+/var/cache/fontconfig: not cleaning unwritable cache directory
+/home/mohammed-chnaf/.cache/fontconfig: cleaning cache directory
+/home/mohammed-chnaf/.cache/fontconfig: invalid cache file: 4e9ef4e8ddc20cff03e1b7b5717652e7-le64.cache-9
+/home/mohammed-chnaf/.cache/fontconfig: invalid cache file: 7ef2298fde41cc6eeb7af42e48b7d293-le64.cache-9
+/home/mohammed-chnaf/.cache/fontconfig: invalid cache file: a211158dcdacfed68f9c941be4978d90-le64.cache-9
+/home/mohammed-chnaf/.cache/fontconfig: invalid cache file: 7dde19010034ad89c63d415e4d6cf6ba-le64.cache-9
+/home/mohammed-chnaf/.fontconfig: not cleaning non-existent cache directory
+fc-cache: succeeded
