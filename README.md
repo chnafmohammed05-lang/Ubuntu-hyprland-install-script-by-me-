@@ -33,7 +33,7 @@ This repository contains an install script to set up Hyprland and related packag
 - Installs a Wayland compositor toolchain and a terminal emulator
 - Optionally installs a minimal desktop environment or essential apps
 - Configures basic Hyprland config files (user may need to customize)
-
+- and places it as a separate desktop session 
 Adjust these steps to match the actual script behaviour.
 
 ## Customization
